@@ -25,21 +25,31 @@ public class KanbanColumnControler {
     @Autowired
     private KanbanColumnService kanbanColumnService;
 
+    //cria Column
     @PostMapping
     public ResposeKanbanColumDTO createColumn(@RequestBody @Valid CreateKanbanColumnDTO dto){
         return kanbanColumnService.createKanbanColum(dto);
     }
 
+    //recupera todas as columns
     @GetMapping
     public List<ResposeKanbanColumDTO> getAllColumns(){
         return kanbanColumnService.getAllColumns();
     }
 
+    //recupera por id
+    @GetMapping("/{id}")
+    public ResposeKanbanColumDTO getById(@PathVariable String id){
+        kanbanColumnService.getKanbanColum(id);
+    }
+
+    //deleta column com id
     @DeleteMapping("/{id}")
     public void deleteColum(@PathVariable String id){
         kanbanColumnService.deleteKanbanColumn(id);
     }
 
+    //atualiza column com id
     @PutMapping("/{id}")
     public void updateColumn(@PathVariable String id,@RequestBody @Valid UpdateKanbanColumnDTO dto){
         kanbanColumnService.updateColumn(id, dto);

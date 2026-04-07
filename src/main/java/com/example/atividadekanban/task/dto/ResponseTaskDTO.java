@@ -13,7 +13,7 @@ public class ResponseTaskDTO {
 
     private String id;
     private String name;
-    private int position;
+    private Integer position;
     private String createdDate;
     private String dueDate;
     private boolean completed;

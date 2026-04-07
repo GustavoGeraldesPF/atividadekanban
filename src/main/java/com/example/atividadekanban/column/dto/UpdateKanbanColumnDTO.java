@@ -11,6 +11,6 @@ public class UpdateKanbanColumnDTO {
 
     private String id;
     private String name;
-    private int position;
+    private Integer position;
     private String boardId;
 }

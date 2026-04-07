@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class UpdateTaskDTO {
     private String name;
-    private int position;
+    private Integer position;
     private String dueDate;
     private boolean completed;
     private java.util.List<String> tags;

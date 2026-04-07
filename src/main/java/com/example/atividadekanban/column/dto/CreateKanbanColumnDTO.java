@@ -15,7 +15,7 @@ public class CreateKanbanColumnDTO {
     private String name;
     
     @NotNull
-    private int position;
+    private Integer position;
 
     @NotBlank(message = "Board ID must not be blank")
     private String boardId;

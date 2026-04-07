@@ -17,7 +17,7 @@ public class CreateTaskDTO {
     private String name;
 
     @NotNull(message = "Position is required") 
-    private int position;
+    private Integer position;
 
     @NotBlank(message = "Created date must not be blank")
     private String createdDate;
